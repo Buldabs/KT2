@@ -1,0 +1,46 @@
+﻿.features {
+  padding: 50px 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px;
+  background: #fff;
+}
+
+.cardTitle {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.cardText {
+  font-size: 14px;
+  color: #555;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
